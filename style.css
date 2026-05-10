@@ -1,0 +1,53 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif; 
+}
+
+body {
+    background-color: #8a3ffc; /*اللون البنفسجي ة */
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.clock-container {
+    background-color: white;
+    padding: 40px 60px;
+    border-radius: 40px; /* حواف منحنية كبيرة مثل الصورة */
+    
+}
+
+.clock-content {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.time-box {
+    text-align: center;
+}
+
+.time-box span {
+    display: block;
+    font-size: 100px; /* حجم أرقام الساعة */
+    font-weight: 500;
+    color: #1a1a1a;
+    line-height: 1;
+}
+
+.time-box p {
+    font-size: 14px;
+    color: #333;
+    margin-top: 15px;
+    letter-spacing: 1px;
+}
+
+.separator {
+    font-size: 80px;
+    font-weight: 500;
+    color: #1a1a1a;
+    padding-bottom: 30px; /* لضبط محاذاة النقطتين مع الأرقام */
+}
